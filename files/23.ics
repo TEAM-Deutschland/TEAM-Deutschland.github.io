@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+X-LIC-LOCATION:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:GMT+2
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:GMT+1
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20261208T150000
+DTEND;TZID=Europe/Berlin:20261208T160000
+DTSTAMP:20260928T155127Z
+ORGANIZER;CN=TEAM D:mailto:teamdeut@gmail.com
+UID:7tastkg9u9cmsfvlaiom4q8ciu@google.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=sebastian.lange@tum.de;X-NUM-GUESTS=0:mailto:sebastian.lange@tum.de
+X-MICROSOFT-CDO-OWNERAPPTID:520902444
+CREATED:20260928T122251Z
+DESCRIPTION:Liebe Kolleginnen und Kollegen\,<br><br>hiermit wollen wir ein 
+ "Save the Date" für den nächsten TEAM-D-Termin am <b>Dienstag\, 08.12.2026<
+ /b> um <b>15 Uhr</b> verschicken (anbei). Wir werden diesen Termineintrag i
+ m Verlauf nochmals mit dem Thema sowie den Fällen aktualisieren.<br><br>Wer
+  Interesse hat\, ein Thema vorzubereiten\, meldet sich sehr gerne unter <a 
+ href="mailto:info@team-deutschland.org" target="_blank"><u><u>info@team-deu
+ tschland.org</u></u></a>.<br><br>Wir würden uns sehr freuen\, wenn Sie/Ihr 
+ diese Einladung an weitere Interessierte innerhalb (und auch außerhalb) Ihr
+ es Standortes weiterleiten würden. Alle Informationen\, inklusive der Proto
+ kolle der bisherigen Treffen\, finden sich auch zentral unter <a href="http
+ s://team-deutschland.org." target="_blank"><u><u>https://team-deutschland.o
+ rg.</u></u></a> <br><br>Zum Versand der zu diskutierenden Fälle vorab sowie
+  zur Angabe Ihrer EFN (für die Fortbildungspunkte) wären wir um eine Eintra
+ gung in den E-Mail-Verteiler dankbar (<a href="https://forms.gle/TMvsKzPpRw
+ C4bhME6)." target="_blank"><u><u>https://forms.gle/TMvsKzPpRwC4bhME6).</u><
+ /u></a><br><br>Herzliche Grüße\,<br>Alexander Desuki\, Ina Pretzell und Seb
+ astian Lange für TEAM-D<br><br><i>23. TEAM-D Plattformtreffen:<br><a href="
+ https://uni-due.zoom-x.de/j/65409888638?pwd=7n1BEqWVR27kdFS8bPr5uWp7ffQhnh.
+ 1">https://uni-due.zoom-x.de/j/65409888638?pwd=7n1BEqWVR27kdFS8bPr5uWp7ffQh
+ nh.1</a><br><br>Meeting-ID: 654 0988 8638<br>Kenncode: 674518<br></i>
+LAST-MODIFIED:20260928T155110Z
+LOCATION:https://uni-due.zoom-x.de/j/65409888638?pwd=7n1BEqWVR27kdFS8bPr5uW
+ p7ffQhnh.1
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY: 23. TEAM-D Plattformtreffen (N.N.)
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:This is an event reminder
+TRIGGER:-P0DT0H30M0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

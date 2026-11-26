@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+X-LIC-LOCATION:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:GMT+2
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:GMT+1
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20260929T150000
+DTEND;TZID=Europe/Berlin:20260929T160000
+DTSTAMP:20260928T160241Z
+ORGANIZER;CN=TEAM D:mailto:teamdeut@gmail.com
+UID:7pdgb2bp0651k0k49pe50vfcvp@google.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=sebastian.lange@tum.de;X-NUM-GUESTS=0:mailto:sebastian.lange@tum.de
+X-MICROSOFT-CDO-OWNERAPPTID:1275286661
+CREATED:20260629T185846Z
+DESCRIPTION:Liebe Kolleginnen und Kollegen\,<br><br>hiermit wollen wir an d
+ en nächsten TEAM-D-Termin morgen\, <b>Dienstag\, 29.09.2026\, um 15 Uhr </b
+ >erinnern.<br><br>Wie angekündigt wollen wir die morgige Session zweiteilen
+ :<br>Im ersten Teil wollen wir ein Forum zum Austausch bzgl. des aktuell an
+ gelaufenen <b>Daraxonrasib GNMP</b> bieten - hier erscheint uns aktuell die
+  logistische Umsetzung noch schwierig bzw. vielleicht haben einzelne Zentre
+ n hierfür eine gute Lösung gefunden.<br>Im zweiten Teil wollen wir uns dann
+  dem <b>Management seltener Fusionen</b> widmen\, vielen Dank an Vivek aus 
+ Würzburg für die Zusendung von Fällen!<br><br>Auch wollen wir den nächsten 
+ TEAM-D-Termin für den <b>08.12.2026</b> ankündigen – hier habt ihr bereits 
+ ein Save-the-Date erhalten. Aktuell haben wir für diesen Termin noch kein T
+ hema festgelegt - <b>wer eine Idee hat oder mithelfen möchte ein Thema vorz
+ ubereiten\, meldet sich sehr gerne unter <a href="mailto:info@team-deutschl
+ and.org" target="_blank"><u><u>info@team-deutschland.org</u></u></a></b><br
+ ><br>Wir würden uns sehr freuen\, wenn Sie/Ihr diese Einladung an weitere I
+ nteressierte innerhalb (und auch außerhalb) Ihres Standortes weiterleiten w
+ ürden. Alle Informationen\, einschließlich der Protokolle der bisherigen Tr
+ effen\, finden sich auch zentral unter <a href="https://team-deutschland.or
+ g." target="_blank"><u><u>https://team-deutschland.org.</u></u></a><br><br>
+ Zum Versand der zu diskutierenden Fälle vorab sowie zur Angabe Ihrer EFN (f
+ ür die Fortbildungspunkte) wären wir um eine Eintragung in den E-Mail-Verte
+ iler dankbar (<a href="https://forms.gle/TMvsKzPpRwC4bhME6)." target="_blan
+ k"><u><u>https://forms.gle/TMvsKzPpRwC4bhME6).</u></u></a><br><br>Herzliche
+  Grüße\,<br>Alexander Desuki\, Ina Pretzell und Sebastian Lange für TEAM-D<
+ br><br><i>22. TEAM-D Plattformtreffen:<br><a href="https://uni-due.zoom-x.d
+ e/j/67872466494?pwd=e95bDhBjJYo2q6ErIepOehwfjNaatl.1">https://uni-due.zoom-
+ x.de/j/67872466494?pwd=e95bDhBjJYo2q6ErIepOehwfjNaatl.1</a><br><br>Meeting-
+ ID: 678 7246 6494<br>Kenncode: 782727</i>
+LAST-MODIFIED:20260928T160221Z
+LOCATION:https://uni-due.zoom-x.de/j/67872466494?pwd=e95bDhBjJYo2q6ErIepOeh
+ wfjNaatl.1
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:22. TEAM-D Plattformtreffen (Daraxonrasib + seltene Fusionen)
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:This is an event reminder
+TRIGGER:-P0DT0H30M0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR
