@@ -5,6 +5,12 @@ permalink: /publikationen/
 author_profile: true
 ---
 
+## Publikationen
+*What Do German Molecular Tumor Boards Recommend in Patients with PIK3CA-Mutated Tumors? Launch and First Results from the German Transsectoral Molecular Tumor Board Exchange Platform Deutschland*  
+Pretzell et al., Oncol Res Treat. 2024;47(9):410-419.  
+[Pubmed](https://pubmed.ncbi.nlm.nih.gov/38714183/)  
+[doi](https://doi.org/10.1159/000539217)
+
 ## Projekte
 Aus TEAM-D sind mittlerweile zahlreiche wissenschaftliche Projekte hervorgegangen; weitere wurden über die Plattform verbreitet.
 
@@ -52,9 +58,3 @@ Weitere Informationen finden sich in der [AIO-Studiendatenbank](https://www.aio-
 **Real-world Evidence on IDH1/2-mutated Biliary Tract Cancer in Germany**  
 *Multizentrische Erhebung von Real-World-Daten zu IDH1/2-mutierten Gallengangskarzinomen in Deutschland, u. a. zum Therapieansprechen unter Ivosidenib*  
 Weitere Informationen finden sich in der [AIO-Studiendatenbank](https://www.aio-portal.de/studie/232--realidhy.html) und dem [Studienprotokoll](https://www.aio-portal.de/files/content/studien/studiendatenbank/AIO-TF-YMO-0324_s.pdf). 
-
-## Publikationen
-*What Do German Molecular Tumor Boards Recommend in Patients with PIK3CA-Mutated Tumors? Launch and First Results from the German Transsectoral Molecular Tumor Board Exchange Platform Deutschland*  
-Pretzell et al., Oncol Res Treat. 2024;47(9):410-419.  
-[Pubmed](https://pubmed.ncbi.nlm.nih.gov/38714183/)  
-[doi](https://doi.org/10.1159/000539217)
