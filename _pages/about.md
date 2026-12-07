@@ -22,7 +22,7 @@ Wir freuen uns, dass im Mai 2024 die erste im TEAM-D entstandene Publikation ver
 
 Aus TEAM-D sind mittlerweile zahlreiche wissenschaftliche Projekte hervorgegangen bzw. über die Plattform verbreitet worden, darunter *PHOENIX*, *REBIND*, *KEAP-GRACE*, *TROPEX-M*, *ALKregistry*, *HER-SEQ*, *MEK Light*, *TREAT-FGFR* und *RealIDHy*. Eine Übersicht findet sich unter [Projekte & Publikationen](https://team-deutschland.org/publikationen/). 
 
-Das nächste Treffen ist für Dienstag, 08.12.2026 um 15 Uhr angesetzt (*Thema wird noch bekannt gegeben*). Der darauffolgende Termin wird in der [Terminübersicht](https://team-deutschland.org/termine/) veröffentlicht, sobald er feststeht.
+Das nächsten Treffen sind für Dienstag, 08.12.2026 um 15 Uhr angesetzt (*Fusionen*) sowie für Dienstag, 16.02.2027 um 15 Uhr (*Daraxonrasib*) angesetzt. Der darauffolgende Termin wird in der [Terminübersicht](https://team-deutschland.org/termine/) veröffentlicht, sobald er feststeht.
 
 **Zur frühzeitigen Information und besseren Absprache bitten wir um Eintragung in den [Mailverteiler](https://forms.gle/TMvsKzPpRwC4bhME6).**
 

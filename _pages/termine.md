@@ -59,16 +59,14 @@ author_profile: true
 ### Daraxonrasib / Fusionen (Dienstag, 29.09.2026 15 Uhr)  
 *Das Protokoll des Treffens wird zur Zeit erstellt.*
 
-### N.N. (Dienstag, 08.12.2026 15 Uhr)  
+### Fusionen (Dienstag, 08.12.2026 15 Uhr)
 [Zoom-Link](https://uni-due.zoom-x.de/j/65409888638?pwd=7n1BEqWVR27kdFS8bPr5uWp7ffQhnh.1)  
 Meeting ID: *654 0988 8638*  
 Passcode: 674518 
 [Outlook-Kalendareintrag](https://team-deutschland.org/files/23.ics)
 
-<!--
-### N.N. (Dienstag, xxx 15 Uhr)  
-[Zoom-Link](xx)  
-Meeting ID: *654 0988 8638*  
-Passcode: 674518 
+### Daraxonrasib (Dienstag, 16.02.2027 15 Uhr)  
+[Zoom-Link](https://uni-due.zoom-x.de/j/67094247826?pwd=jEfLseKQpmoZ7tUtsfcpfP5mAI7p9b.1)  
+Meeting ID: *670 9424 7826*  
+Passcode: 664063
 [Outlook-Kalendareintrag](https://team-deutschland.org/files/24.ics)
--->
